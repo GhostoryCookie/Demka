@@ -1,25 +1,47 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-
+using System.Net.Http.Json;
+using System.Text.RegularExpressions;
 namespace DemkaEx.Forms
 {
     public partial class APIForm : Form
     {
+        HttpClient client = new HttpClient();
+
         public APIForm()
         {
             InitializeComponent();
         }
 
-        private void label2_Click(object sender, EventArgs e)
+        private async void btnGet_Click(object sender, EventArgs e)
         {
-
+            try
+            {
+                Message message = await client.GetFromJsonAsync<Message>("http://localhost:4444/TransferSimulator/");
+                labelGet.Text = message.value;
+            }
+            catch (HttpRequestException)
+            {
+                MessageBox.Show("Соединение не установлено!");
+            }
         }
+
+        private void btnCheck_Click(object sender, EventArgs e)
+        {
+            if (labelGet.Text == "Нет данных для проверки")
+                labelCheck.Text = "Нет данных для проверки! Нажмите 'Получить данные'";
+
+            else
+            {
+                if (Regex.IsMatch(labelGet.Text, @"^[0-9]+$"))
+                    labelCheck.Text = "";
+                else
+                    labelCheck.Text = "";
+            }
+        }
+    }
+
+    class Message
+    {
+        public string value { get; set; }
     }
 }

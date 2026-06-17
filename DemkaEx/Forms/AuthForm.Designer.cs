@@ -87,6 +87,7 @@
             btnLogin.TabIndex = 5;
             btnLogin.Text = "Войти";
             btnLogin.UseVisualStyleBackColor = true;
+            btnLogin.Click += btnLogin_Click;
             // 
             // AuthForm
             // 

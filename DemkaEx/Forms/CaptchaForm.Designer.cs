@@ -28,45 +28,105 @@
         /// </summary>
         private void InitializeComponent()
         {
-            tableLayoutPanel1 = new TableLayoutPanel();
-            tableLayoutPanel2 = new TableLayoutPanel();
-            button1 = new Button();
-            pictureBox1 = new PictureBox();
-            pictureBox2 = new PictureBox();
-            pictureBox3 = new PictureBox();
-            pictureBox4 = new PictureBox();
+            tableLayoutPanelPictures = new TableLayoutPanel();
             picture1 = new PictureBox();
             picture2 = new PictureBox();
             picture3 = new PictureBox();
             picture4 = new PictureBox();
-            tableLayoutPanel1.SuspendLayout();
-            tableLayoutPanel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            tableLayoutPanel2 = new TableLayoutPanel();
+            pictureBox2 = new PictureBox();
+            pictureBox3 = new PictureBox();
+            pictureBox1 = new PictureBox();
+            pictureBox4 = new PictureBox();
+            btnCheck = new Button();
+            tableLayoutPanelPictures.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picture1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picture2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picture3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picture4).BeginInit();
+            tableLayoutPanel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             SuspendLayout();
             // 
-            // tableLayoutPanel1
+            // tableLayoutPanelPictures
             // 
-            tableLayoutPanel1.ColumnCount = 2;
-            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
-            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
-            tableLayoutPanel1.Controls.Add(picture1, 0, 0);
-            tableLayoutPanel1.Controls.Add(picture2, 1, 0);
-            tableLayoutPanel1.Controls.Add(picture3, 0, 1);
-            tableLayoutPanel1.Controls.Add(picture4, 1, 1);
-            tableLayoutPanel1.Location = new Point(12, 12);
-            tableLayoutPanel1.Name = "tableLayoutPanel1";
-            tableLayoutPanel1.RowCount = 2;
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
-            tableLayoutPanel1.Size = new Size(300, 300);
-            tableLayoutPanel1.TabIndex = 0;
+            tableLayoutPanelPictures.ColumnCount = 2;
+            tableLayoutPanelPictures.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tableLayoutPanelPictures.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tableLayoutPanelPictures.Controls.Add(picture1, 0, 0);
+            tableLayoutPanelPictures.Controls.Add(picture2, 1, 0);
+            tableLayoutPanelPictures.Controls.Add(picture3, 0, 1);
+            tableLayoutPanelPictures.Controls.Add(picture4, 1, 1);
+            tableLayoutPanelPictures.Location = new Point(12, 12);
+            tableLayoutPanelPictures.Name = "tableLayoutPanelPictures";
+            tableLayoutPanelPictures.RowCount = 2;
+            tableLayoutPanelPictures.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+            tableLayoutPanelPictures.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+            tableLayoutPanelPictures.Size = new Size(300, 300);
+            tableLayoutPanelPictures.TabIndex = 0;
+            // 
+            // picture1
+            // 
+            picture1.BorderStyle = BorderStyle.FixedSingle;
+            picture1.Dock = DockStyle.Fill;
+            picture1.Location = new Point(0, 0);
+            picture1.Margin = new Padding(0);
+            picture1.Name = "picture1";
+            picture1.Size = new Size(150, 150);
+            picture1.SizeMode = PictureBoxSizeMode.StretchImage;
+            picture1.TabIndex = 0;
+            picture1.TabStop = false;
+            picture1.DragDrop += picture_DragDrop;
+            picture1.DragEnter += picture_DragEnter;
+            picture1.MouseDown += picture_MouseDown;
+            // 
+            // picture2
+            // 
+            picture2.BorderStyle = BorderStyle.FixedSingle;
+            picture2.Dock = DockStyle.Fill;
+            picture2.Location = new Point(150, 0);
+            picture2.Margin = new Padding(0);
+            picture2.Name = "picture2";
+            picture2.Size = new Size(150, 150);
+            picture2.SizeMode = PictureBoxSizeMode.StretchImage;
+            picture2.TabIndex = 1;
+            picture2.TabStop = false;
+            picture2.DragDrop += picture_DragDrop;
+            picture2.DragEnter += picture_DragEnter;
+            picture2.MouseDown += picture_MouseDown;
+            // 
+            // picture3
+            // 
+            picture3.BorderStyle = BorderStyle.FixedSingle;
+            picture3.Dock = DockStyle.Fill;
+            picture3.Location = new Point(0, 150);
+            picture3.Margin = new Padding(0);
+            picture3.Name = "picture3";
+            picture3.Size = new Size(150, 150);
+            picture3.SizeMode = PictureBoxSizeMode.StretchImage;
+            picture3.TabIndex = 2;
+            picture3.TabStop = false;
+            picture3.DragDrop += picture_DragDrop;
+            picture3.DragEnter += picture_DragEnter;
+            picture3.MouseDown += picture_MouseDown;
+            // 
+            // picture4
+            // 
+            picture4.BorderStyle = BorderStyle.FixedSingle;
+            picture4.Dock = DockStyle.Fill;
+            picture4.Location = new Point(150, 150);
+            picture4.Margin = new Padding(0);
+            picture4.Name = "picture4";
+            picture4.Size = new Size(150, 150);
+            picture4.SizeMode = PictureBoxSizeMode.StretchImage;
+            picture4.TabIndex = 3;
+            picture4.TabStop = false;
+            picture4.DragDrop += picture_DragDrop;
+            picture4.DragEnter += picture_DragEnter;
+            picture4.MouseDown += picture_MouseDown;
             // 
             // tableLayoutPanel2
             // 
@@ -85,29 +145,6 @@
             tableLayoutPanel2.Size = new Size(300, 300);
             tableLayoutPanel2.TabIndex = 1;
             // 
-            // button1
-            // 
-            button1.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Bold, GraphicsUnit.Point, 204);
-            button1.Location = new Point(216, 318);
-            button1.Name = "button1";
-            button1.Size = new Size(200, 50);
-            button1.TabIndex = 2;
-            button1.Text = "Проверить";
-            button1.UseVisualStyleBackColor = true;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.BorderStyle = BorderStyle.FixedSingle;
-            pictureBox1.Dock = DockStyle.Fill;
-            pictureBox1.Location = new Point(0, 150);
-            pictureBox1.Margin = new Padding(0);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(150, 150);
-            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
-            pictureBox1.Tag = "1";
-            // 
             // pictureBox2
             // 
             pictureBox2.BorderStyle = BorderStyle.FixedSingle;
@@ -120,6 +157,9 @@
             pictureBox2.TabIndex = 1;
             pictureBox2.TabStop = false;
             pictureBox2.Tag = "2";
+            pictureBox2.DragDrop += picture_DragDrop;
+            pictureBox2.DragEnter += picture_DragEnter;
+            pictureBox2.MouseDown += picture_MouseDown;
             // 
             // pictureBox3
             // 
@@ -133,6 +173,25 @@
             pictureBox3.TabIndex = 2;
             pictureBox3.TabStop = false;
             pictureBox3.Tag = "3";
+            pictureBox3.DragDrop += picture_DragDrop;
+            pictureBox3.DragEnter += picture_DragEnter;
+            pictureBox3.MouseDown += picture_MouseDown;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BorderStyle = BorderStyle.FixedSingle;
+            pictureBox1.Dock = DockStyle.Fill;
+            pictureBox1.Location = new Point(0, 150);
+            pictureBox1.Margin = new Padding(0);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(150, 150);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 0;
+            pictureBox1.TabStop = false;
+            pictureBox1.Tag = "1";
+            pictureBox1.DragDrop += picture_DragDrop;
+            pictureBox1.DragEnter += picture_DragEnter;
+            pictureBox1.MouseDown += picture_MouseDown;
             // 
             // pictureBox4
             // 
@@ -146,85 +205,51 @@
             pictureBox4.TabIndex = 3;
             pictureBox4.TabStop = false;
             pictureBox4.Tag = "4";
+            pictureBox4.DragDrop += picture_DragDrop;
+            pictureBox4.DragEnter += picture_DragEnter;
+            pictureBox4.MouseDown += picture_MouseDown;
             // 
-            // picture1
+            // btnCheck
             // 
-            picture1.BorderStyle = BorderStyle.FixedSingle;
-            picture1.Dock = DockStyle.Fill;
-            picture1.Location = new Point(0, 0);
-            picture1.Margin = new Padding(0);
-            picture1.Name = "picture1";
-            picture1.Size = new Size(150, 150);
-            picture1.SizeMode = PictureBoxSizeMode.StretchImage;
-            picture1.TabIndex = 0;
-            picture1.TabStop = false;
-            // 
-            // picture2
-            // 
-            picture2.BorderStyle = BorderStyle.FixedSingle;
-            picture2.Dock = DockStyle.Fill;
-            picture2.Location = new Point(150, 0);
-            picture2.Margin = new Padding(0);
-            picture2.Name = "picture2";
-            picture2.Size = new Size(150, 150);
-            picture2.SizeMode = PictureBoxSizeMode.StretchImage;
-            picture2.TabIndex = 1;
-            picture2.TabStop = false;
-            // 
-            // picture3
-            // 
-            picture3.BorderStyle = BorderStyle.FixedSingle;
-            picture3.Dock = DockStyle.Fill;
-            picture3.Location = new Point(0, 150);
-            picture3.Margin = new Padding(0);
-            picture3.Name = "picture3";
-            picture3.Size = new Size(150, 150);
-            picture3.SizeMode = PictureBoxSizeMode.StretchImage;
-            picture3.TabIndex = 2;
-            picture3.TabStop = false;
-            // 
-            // picture4
-            // 
-            picture4.BorderStyle = BorderStyle.FixedSingle;
-            picture4.Dock = DockStyle.Fill;
-            picture4.Location = new Point(150, 150);
-            picture4.Margin = new Padding(0);
-            picture4.Name = "picture4";
-            picture4.Size = new Size(150, 150);
-            picture4.SizeMode = PictureBoxSizeMode.StretchImage;
-            picture4.TabIndex = 3;
-            picture4.TabStop = false;
+            btnCheck.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Bold, GraphicsUnit.Point, 204);
+            btnCheck.Location = new Point(216, 318);
+            btnCheck.Name = "btnCheck";
+            btnCheck.Size = new Size(200, 50);
+            btnCheck.TabIndex = 2;
+            btnCheck.Text = "Проверить";
+            btnCheck.UseVisualStyleBackColor = true;
+            btnCheck.Click += btnCheck_Click;
             // 
             // CaptchaForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(642, 376);
-            Controls.Add(button1);
+            Controls.Add(btnCheck);
             Controls.Add(tableLayoutPanel2);
-            Controls.Add(tableLayoutPanel1);
+            Controls.Add(tableLayoutPanelPictures);
             FormBorderStyle = FormBorderStyle.FixedToolWindow;
             Name = "CaptchaForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Капча";
-            tableLayoutPanel1.ResumeLayout(false);
-            tableLayoutPanel2.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
+            tableLayoutPanelPictures.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)picture1).EndInit();
             ((System.ComponentModel.ISupportInitialize)picture2).EndInit();
             ((System.ComponentModel.ISupportInitialize)picture3).EndInit();
             ((System.ComponentModel.ISupportInitialize)picture4).EndInit();
+            tableLayoutPanel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
-        private TableLayoutPanel tableLayoutPanel1;
+        private TableLayoutPanel tableLayoutPanelPictures;
         private TableLayoutPanel tableLayoutPanel2;
-        private Button button1;
+        private Button btnCheck;
         private PictureBox picture1;
         private PictureBox picture2;
         private PictureBox picture3;

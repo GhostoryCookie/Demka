@@ -28,60 +28,61 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button1 = new Button();
-            button2 = new Button();
-            label1 = new Label();
-            label2 = new Label();
+            btnGet = new Button();
+            btnCheck = new Button();
+            labelGet = new Label();
+            labelCheck = new Label();
             SuspendLayout();
             // 
-            // button1
+            // btnGet
             // 
-            button1.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button1.Location = new Point(12, 12);
-            button1.Name = "button1";
-            button1.Size = new Size(230, 50);
-            button1.TabIndex = 0;
-            button1.Text = "Получить данные";
-            button1.UseVisualStyleBackColor = true;
+            btnGet.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnGet.Location = new Point(12, 12);
+            btnGet.Name = "btnGet";
+            btnGet.Size = new Size(230, 50);
+            btnGet.TabIndex = 0;
+            btnGet.Text = "Получить данные";
+            btnGet.UseVisualStyleBackColor = true;
+            btnGet.Click += btnGet_Click;
             // 
-            // button2
+            // btnCheck
             // 
-            button2.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button2.Location = new Point(12, 68);
-            button2.Name = "button2";
-            button2.Size = new Size(230, 50);
-            button2.TabIndex = 1;
-            button2.Text = "Отправить результаты теста";
-            button2.UseVisualStyleBackColor = true;
+            btnCheck.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnCheck.Location = new Point(12, 68);
+            btnCheck.Name = "btnCheck";
+            btnCheck.Size = new Size(230, 50);
+            btnCheck.TabIndex = 1;
+            btnCheck.Text = "Отправить результаты теста";
+            btnCheck.UseVisualStyleBackColor = true;
+            btnCheck.Click += btnCheck_Click;
             // 
-            // label1
+            // labelGet
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(276, 27);
-            label1.Name = "label1";
-            label1.Size = new Size(190, 20);
-            label1.TabIndex = 2;
-            label1.Text = "Нет данных для проверки";
+            labelGet.AutoSize = true;
+            labelGet.Location = new Point(276, 27);
+            labelGet.Name = "labelGet";
+            labelGet.Size = new Size(190, 20);
+            labelGet.TabIndex = 2;
+            labelGet.Text = "Нет данных для проверки";
             // 
-            // label2
+            // labelCheck
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(276, 83);
-            label2.Name = "label2";
-            label2.Size = new Size(190, 20);
-            label2.TabIndex = 3;
-            label2.Text = "Нет данных для проверки";
-            label2.Click += label2_Click;
+            labelCheck.AutoSize = true;
+            labelCheck.Location = new Point(276, 83);
+            labelCheck.Name = "labelCheck";
+            labelCheck.Size = new Size(190, 20);
+            labelCheck.TabIndex = 3;
+            labelCheck.Text = "Нет данных для проверки";
             // 
             // APIForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(782, 133);
-            Controls.Add(label2);
-            Controls.Add(label1);
-            Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(labelCheck);
+            Controls.Add(labelGet);
+            Controls.Add(btnCheck);
+            Controls.Add(btnGet);
             FormBorderStyle = FormBorderStyle.FixedToolWindow;
             MaximumSize = new Size(800, 180);
             MinimumSize = new Size(800, 180);
@@ -94,9 +95,9 @@
 
         #endregion
 
-        private Button button1;
-        private Button button2;
-        private Label label1;
-        private Label label2;
+        private Button btnGet;
+        private Button btnCheck;
+        private Label labelGet;
+        private Label labelCheck;
     }
 }
