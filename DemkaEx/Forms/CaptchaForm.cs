@@ -26,6 +26,15 @@ namespace DemkaEx.Forms
 
         }
 
+        private void RandEl()
+        {
+            var boxes = new[] { pictureBox1, pictureBox2, pictureBox3, pictureBox4 };
+            var data = boxes.Select(b => (b.Image, b.Tag)).ToArray();
+            Random.Shared.Shuffle(data);
+            for (int i = 0; i < boxes.Length; i++)
+                (boxes[i].Image, boxes[i].Tag) = data[i];
+        }
+
         private void picture_MouseDown(object sender, MouseEventArgs e)
         {
             ((PictureBox)sender).DoDragDrop(sender, DragDropEffects.Move);
